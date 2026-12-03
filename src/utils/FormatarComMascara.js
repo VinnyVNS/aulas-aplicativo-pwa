@@ -2,6 +2,7 @@ export const MASCARA_NOME = "NOME";
 export const MASCARA_CPF = "###.###.###-##";
 export const MASCARA_DATA_NASCIMENTO = "##/##/####";
 export const MASCARA_TELEFONE = "(##) ####-####";
+export const MASCARA_CEP = "#####-###";
 
 export const formatarComMascara = (value, mask) => {
   if (!value) return "";
